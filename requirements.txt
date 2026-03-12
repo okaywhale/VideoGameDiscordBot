@@ -1,0 +1,6 @@
+aiohttp==3.12.13
+discord.py==2.0.1
+howlongtobeatpy
+python-dotenv==1.1.1
+fuzzywuzzy==0.18.0
+regex
